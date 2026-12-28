@@ -11,7 +11,9 @@ grow from a tiny startup into a Fortune Global 500 company worth more than Apple
 
 Runs in any phone or desktop browser — no install, no sign-up.
 Your progress is saved automatically in your own browser.
-The game is bilingual — switch between 中文 / EN in-game.
+The game is trilingual — Simplified Chinese / Traditional Chinese / English.
+Switch on the start screen, or tap your company name in-game to open Settings;
+your choice is remembered.
 
 The whole game is a single `index.html` file (JS, CSS, and character art all inlined),
 with no external resources. Download it and double-click to play offline.
@@ -76,9 +78,12 @@ with no external resources. Download it and double-click to play offline.
   sub-agents run daily operations and file weekly reports; key decisions pop up
   for your call. More subsidiaries, grander group title:
   Startup → Group → Conglomerate → Business Empire.
-- **First-run ending**: entering the Fortune Global 500 by revenue triggers the
-  ending settlement. Keep expanding toward Top 100, Top 50, #1, and dominance in
-  all 20 industries — or start New Game+, inheriting titles, achievements,
+- **First-run and summit endings**: entering the Fortune Global 500 by revenue
+  triggers the first ending settlement. After that, topping each of the three
+  charts — market cap, cash (Cash Global 500), and annual revenue — earns its
+  own ending and title (Throne of Market Cap / Richer Than Nations / Revenue
+  Summit), and holding all three #1 spots at once triggers the final ending.
+  Keep operating afterward, or start New Game+, inheriting titles, achievements,
   and your in-house AI's previous-generation model.
 - **Achievements, bonds & story**: four achievement categories with rewards and
   wearable titles; six three-act story chains (Rescue Claude from a Ban,
@@ -95,7 +100,7 @@ with no external resources. Download it and double-click to play offline.
 ## Saves
 
 - Progress auto-saves to your browser (localStorage). Close the page and come back;
-  the company keeps running offline and greets you with a duty/autopilot report.
+  the company keeps running offline under AI Autopilot and greets you with a report.
 - **Save management** (Company page, "💾 存档"): export your save as a file or copy
   it as text, and import it on another device or browser to move your progress
   between phone and desktop. Imports are previewed and your current save is
