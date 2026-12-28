@@ -11,7 +11,7 @@ grow from a tiny startup into a Fortune Global 500 company worth more than Apple
 
 Runs in any phone or desktop browser — no install, no sign-up.
 Your progress is saved automatically in your own browser.
-(Note: the game UI is currently in Chinese.)
+The game is bilingual — switch between 中文 / EN in-game.
 
 The whole game is a single `index.html` file (JS, CSS, and character art all inlined),
 with no external resources. Download it and double-click to play offline.
