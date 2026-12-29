@@ -22,7 +22,7 @@ with no external resources. Download it and double-click to play offline.
 
 - **Found your company**: pick a name, start with ¥120K and one GPU server.
   Register Doubao and DeepSeek by hand to get your first employees, then start
-  taking commissions. One game day = 5 real minutes; pause and 1×/2×/4× speed available.
+  taking commissions. One game day = 4 real minutes at 1× (2 min at 2×, exactly 60 seconds at 4×); pause and speed controls available.
 - **Employees**: eleven AI girls (GPT, Claude, Gemini, DeepSeek, Grok, Muse, Qwen, Kimi,
   GLM, Doubao, Wenxin), each starting as her 1★ launch version and iterating up to 6★
   as she works (Wenxin peaks at 1★). Six stats — Reasoning / Writing / Multimodal /
@@ -32,6 +32,20 @@ with no external resources. Download it and double-click to play offline.
   GPT turns into a derpy dragon at low quota, DeepSeek raids the snack cabinet,
   Doubao sometimes fabricates results (then apologizes to cut the losses)…
   Tap a portrait to chat, praise, buy milk tea, or give gifts to raise affection.
+- **De-homogenized · every AI is different**: similar totals at the same star,
+  wildly different shapes — each girl has her own six-stat growth curve (Claude
+  maxes Reasoning/Writing with quota at the bottom, DeepSeek maxes Quota with
+  Multimodal at the bottom, Doubao maxes Speed with Reasoning at the bottom,
+  Wenxin peaks at 1★, GLM blooms late at night), one strong signature passive
+  plus one real weakness (Claude code crits but is allergic to Chinese writing,
+  Gemini is multimodal-unleashed but melts down, Grok's savage marketing goes
+  viral 35% / backfires 20%, Qwen's commercial conversion adds +12% rewards…),
+  and different salaries (DeepSeek cheap & cheerful, Claude priciest on the team).
+  The dispatch panel shows fit grades (S/A/B/C/D), solo ETA and estimated reward,
+  so the payoff gap is obvious; smart dispatch and autopilot pick by specialty
+  and value. CEOs have industry affinity: +18% revenue in a home industry
+  (Qwen e-commerce, Doubao short video, Grok cars…); mismatches start discounted
+  and train up with tenure.
 - **Recruitment is registration, not gacha**: new AIs join through "model access"
   task chains — overseas models need an overseas IP, phone number, payment method
   and platform accounts (Claude is especially strict; mind the ban risk),
@@ -50,6 +64,10 @@ with no external resources. Download it and double-click to play offline.
   reserved for your in-house model), build GPU clusters, overseas lines, R&D labs,
   snack cabinets and more. Five-branch tech tree with three mutually exclusive
   strategic routes: open vs closed source, domestic vs overseas, ToC vs ToB.
+  Every node is a large permanent percentage or a real feature (Channel Compliance
+  feeds overseas revenue, big-client rewards and Claude strikes — not just access
+  speed); maxing a line visibly changes your pace, and the Research tab summarizes
+  all active bonuses at the top.
 - **In-house model**: once all 11 AIs are connected, at least 3 are 6★, the company
   is public, the final tech node is done, and you have 12 desks, launch a four-stage
   R&D project (data prep → pretraining → alignment → release) to create your own
@@ -70,14 +88,32 @@ with no external resources. Download it and double-click to play offline.
   with capital locked for months. Expect follow-on rounds, blowups, acquisitions,
   and IPO exits. Send an AI to do 3 days of due diligence first for better odds
   and downside protection.
-- **Subsidiaries & the group**: 20 business directions (phones, cars, rockets,
-  GPUs, securities, cloud, e-commerce, games, robots, short video…) —
-  assign one AI as CEO per subsidiary, up to 12 at once, and name both the
-  company and its products. Go from project approval to R&D, factory/license,
-  and product launch, fighting industry leaders for market share while the CEO's
-  sub-agents run daily operations and file weekly reports; key decisions pop up
-  for your call. More subsidiaries, grander group title:
-  Startup → Group → Conglomerate → Business Empire.
+- **Subsidiaries & the group (its own Branches tab)**: 20 business directions
+  (phones, cars, rockets, GPUs, securities, cloud, e-commerce, games, robots,
+  short video…) — assign one AI as CEO per subsidiary, up to 12 at once, and
+  name both the company and its products. Every industry has a leader plus #2
+  and #3 rivals; share is decided by product power / price / marketing, and
+  rivals start price wars, launch new products, and poach sub-agents. Each
+  subsidiary runs flagship / budget / experimental product lines with tunable
+  pricing, capacity, R&D and marketing spend; products age, become hits, or
+  flop into recalls. Sub-agents split into R&D / market / ops teams — train
+  them, watch them grow, keep them from being poached; swapping CEOs costs a
+  handover fee and cooldown. Subsidiaries supply each other (own chips in own
+  phones…), share a user pool, and draw on a group fund pool for bailouts;
+  monthly industry events include chip shortages, policy support, consumer
+  winters, and rival blowup acquisitions. Autopilot reprices, iterates,
+  counters rivals, and moves funds for you. All 20 industries have their own
+  character: e-commerce is price-led, short video marketing-led, rockets and
+  lithography product-led, with different volatility, decay, regulation,
+  capacity sensitivity and hit variance (securities revenue rides the stock
+  market). Each industry has a signature mechanic with three playbooks (phone
+  ecosystem lock-in, car autopilot level, rocket launch window, GPU process
+  node, e-commerce sale cadence, short-video recommendation algorithm…);
+  rivals come in price-war / tech / marketing / conservative personalities with
+  different counter styles, and industry events are industry-specific (upgrade
+  waves, battery scandals, bull-market frenzies, micro-drama booms…).
+  More subsidiaries, grander group
+  title: Startup → Group → Conglomerate → Business Empire.
 - **First-run and summit endings**: entering the Fortune Global 500 by revenue
   triggers the first ending settlement. After that, topping each of the three
   charts — market cap, cash (Cash Global 500), and annual revenue — earns its
@@ -95,7 +131,9 @@ with no external resources. Download it and double-click to play offline.
   investment banking, subsidiaries, in-house AI, front desk, interaction/story,
   achievements). It executes every action, online and offline, with a full log —
   guarded by a cash safety line and position caps. It never fires anyone and
-  never touches positions you opened manually. Turn it on and be a hands-off boss.
+  never touches positions you opened manually. When understaffed, recruiting new
+  AIs comes first: one AI is reserved for the access chain and the front desk
+  stays vacant under 4 staff, resuming rotation once staffed. Turn it on and be a hands-off boss.
 
 ## Saves
 
@@ -108,6 +146,10 @@ with no external resources. Download it and double-click to play offline.
   for one-click rollback.
 - Heads-up: saves live only in the current browser — export one before clearing
   cache or switching browsers.
+- HQ shows a persistent "one thing to do now" bottleneck card that jumps to the right page; new players get a five-step guide.
+- Commissions carry trade-off conditions: client personality preferences, confidential bans, rush jobs, strict-acceptance rework negotiation; assignment shows recommendations and risks, deliveries get debriefs remembered by staff.
+- Major decisions (funding/IPO/big trades/story) pause for the player by default; autopilot logs become a daily briefing with mistake attribution; a company weekly is generated every week.
+- Secondary sections fold by default (preferences remembered), section nav can expand/collapse all — no more endless scrolling.
 - Updates never wipe your save: old saves are migrated and filled in automatically.
 
 ## Play locally / self-host
