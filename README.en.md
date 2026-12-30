@@ -23,13 +23,16 @@ with no external resources. Download it and double-click to play offline.
 - **Found your company**: pick a name, start with ¥120K and one GPU server.
   Register Doubao and DeepSeek by hand to get your first employees, then start
   taking commissions. One game day = 4 real minutes at 1× (2 min at 2×, exactly 60 seconds at 4×); pause and speed controls available.
-- **Employees**: eleven AI girls (GPT, Claude, Gemini, DeepSeek, Grok, Muse, Qwen, Kimi,
-  GLM, Doubao, Wenxin), each starting as her 1★ launch version and iterating up to 6★
-  as she works (Wenxin peaks at 1★). Six stats — Reasoning / Writing / Multimodal /
+- **Employees**: seventeen AI girls (GPT, Claude, Gemini, DeepSeek, Grok, Muse, Qwen,
+  Kimi, GLM, Doubao, Wenxin, Llama, MiniMax, Mistral, Hunyuan, RWKV, Perplexity),
+  each starting as her 1★ launch version and iterating up as she works, with star caps
+  tiered by real-world strength (up to 6★; Wenxin peaks at 1★, RWKV 3★, local/multimodal 4★).
+  Three-view art: side view walking, back view in the elevator, front at rest;
+  not-yet-recruited girls show greyed out. Six stats — Reasoning / Writing / Multimodal /
   Context / Quota / Speed — so matching the right girl to the right job matters.
   Quota is stamina; exhausted AIs rest, and there's a night shift.
   Each has meme mechanics: Claude strikes if fed too many Chinese tasks,
-  GPT turns into a derpy dragon at low quota, DeepSeek raids the snack cabinet,
+  GPT turns into a derpy dragon after delivering 5 jobs within 72 hours (stronger stats, derpy for at least 12 hours), DeepSeek raids the snack cabinet,
   Doubao sometimes fabricates results (then apologizes to cut the losses)…
   Tap a portrait to chat, praise, buy milk tea, or give gifts to raise affection.
 - **De-homogenized · every AI is different**: similar totals at the same star,
@@ -49,8 +52,10 @@ with no external resources. Download it and double-click to play offline.
 - **Recruitment is registration, not gacha**: new AIs join through "model access"
   task chains — overseas models need an overseas IP, phone number, payment method
   and platform accounts (Claude is especially strict; mind the ban risk),
-  domestic models need real-name verification and an API application.
-  Send an existing employee to run the signup gauntlet.
+  domestic models need real-name verification and an API application, and local
+  open models go through weight download + local deployment (occupying GPU server
+  compute; more servers, stronger). Send an existing employee to run the signup
+  gauntlet; unrecruited cards show the full access chain's total cost and time.
 - **Commissions**: five client tiers — students, individuals, small businesses,
   big tech, government & research — from graduation theses and résumé polishing
   to NVIDIA GPU drivers and aerospace chip projects. Up to 3 AIs per job;
@@ -59,25 +64,27 @@ with no external resources. Download it and double-click to play offline.
 - **Headquarters**: a cutaway company tower where the AIs walk around, use rooms,
   and ride the elevator between floors. The front desk rotates every 4 hours to
   receive visitors (investors, partners, clients, media…), each girl with her own
-  reception skill. Drag to pan, pinch / double-tap / buttons to zoom, day-night lighting.
-- **Facilities & research**: expand the office for more desks (the 12th desk is
+  reception skill. Drag to pan, pinch / double-tap / buttons to zoom, day-night
+  lighting; the elevator takes 2 riders per trip with queuing, and rooms have
+  capacity caps with overflow diversion instead of everyone piling in.
+- **Facilities & research**: expand the office for more desks (up to 18, the last
   reserved for your in-house model), build GPU clusters, overseas lines, R&D labs,
   snack cabinets and more. Five-branch tech tree with three mutually exclusive
   strategic routes: open vs closed source, domestic vs overseas, ToC vs ToB.
-  Every node is a large permanent percentage or a real feature (Channel Compliance
-  feeds overseas revenue, big-client rewards and Claude strikes — not just access
-  speed); maxing a line visibly changes your pace, and the Research tab summarizes
-  all active bonuses at the top.
-- **In-house model**: once all 11 AIs are connected, at least 3 are 6★, the company
-  is public, the final tech node is done, and you have 12 desks, launch a four-stage
-  R&D project (data prep → pretraining → alignment → release) to create your own
-  12th AI: name her, allocate her stats, pick her trait, upload her portrait.
+  Every node is a large permanent percentage or a real feature; maxing a line
+  visibly changes your pace, the Research tab summarizes all active bonuses at
+  the top, and the whole tree can be queued in one click.
+- **In-house model**: once all 17 AIs are collected (plus IPO, final tech, 18 desks),
+  launch a four-stage R&D project (data prep → pretraining → alignment → release)
+  to create your own 18th AI: name her, allocate her stats, pick her trait, upload her portrait.
 - **Three Top-500 leaderboards**: market cap, cash reserves, and annual revenue
   (Fortune Global 500), with your company inserted live among Apple, NVIDIA,
   Microsoft and friends.
 - **Funding, IPO & stocks**: raise from angel to Pre-IPO, ring the bell, and trade
   shares of leaderboard companies with daily price moves and dividends.
-  Large stakes unlock partnerships, board seats, even acquisitions.
+  Large stakes unlock partnerships, board seats, even acquisitions. You can visit
+  leaderboard giants to sign big orders (they also come to you), and excess cash
+  can go into staged share buybacks or reputation-raising donations.
   Feeling brave? Margin long or short up to 100× — at 100× a ~0.85% move against
   you means liquidation. The liquidation price is shown before you open a position.
 - **Revenue lines**: beyond commissions — API usage fees, SaaS subscriptions, ads,
@@ -96,7 +103,8 @@ with no external resources. Download it and double-click to play offline.
   rivals start price wars, launch new products, and poach sub-agents. Each
   subsidiary runs flagship / budget / experimental product lines with tunable
   pricing, capacity, R&D and marketing spend; products age, become hits, or
-  flop into recalls. Sub-agents split into R&D / market / ops teams — train
+  flop into recalls. Subsidiary staff are dispatched from your connected small AIs
+  (R&D / market / ops, one posting each). Sub-agents split into R&D / market / ops teams — train
   them, watch them grow, keep them from being poached; swapping CEOs costs a
   handover fee and cooldown. Subsidiaries supply each other (own chips in own
   phones…), share a user pool, and draw on a group fund pool for bailouts;
@@ -121,6 +129,16 @@ with no external resources. Download it and double-click to play offline.
   Summit), and holding all three #1 spots at once triggers the final ending.
   Keep operating afterward, or start New Game+, inheriting titles, achievements,
   and your in-house AI's previous-generation model.
+- **Acquisitions & funds (late-game cash sinks)**: after industry expansion, acquire
+  rotating target companies (due diligence, negotiation, cash-only closing, three-way
+  integration; talent targets buff the whole team without taking a desk), or lock idle
+  cash into steady / industry / venture funds — industry funds discount acquisitions,
+  venture funds occasionally incubate a recruitable small AI. Grow fast early and a
+  giant may offer to invest in or acquire you: accept and become its strongest division,
+  or refuse and turn the tables later — both lines have their own achievements.
+- **New-player guidance**: only HQ / Tasks / Staff / Company start open, stocks are
+  open from day one, and the rest unlock by milestone with skippable first-use
+  tutorials you can revisit in Settings.
 - **Achievements, bonds & story**: four achievement categories with rewards and
   wearable titles; six three-act story chains (Rescue Claude from a Ban,
   DeepSeek Goes Viral and Crashes, Talent Poaching, Compute Shortage…)
@@ -146,7 +164,7 @@ with no external resources. Download it and double-click to play offline.
   for one-click rollback.
 - Heads-up: saves live only in the current browser — export one before clearing
   cache or switching browsers.
-- HQ shows a persistent "one thing to do now" bottleneck card that jumps to the right page; new players get a five-step guide.
+- HQ shows a persistent "one thing to do now" bottleneck card that jumps to the right page.
 - Commissions carry trade-off conditions: client personality preferences, confidential bans, rush jobs, strict-acceptance rework negotiation; assignment shows recommendations and risks, deliveries get debriefs remembered by staff.
 - Major decisions (funding/IPO/big trades/story) pause for the player by default; autopilot logs become a daily briefing with mistake attribution; a company weekly is generated every week.
 - Secondary sections fold by default (preferences remembered), section nav can expand/collapse all — no more endless scrolling.
